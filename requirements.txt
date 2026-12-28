@@ -1,0 +1,7 @@
+jupyterlab
+matplotlib>=3.10
+pillow
+spacy>=3.8,<3.9
+torch
+transformers
+vaderSentiment==3.3.2
